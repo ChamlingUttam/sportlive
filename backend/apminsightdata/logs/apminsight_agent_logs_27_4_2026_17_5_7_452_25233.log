@@ -1,0 +1,917 @@
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "events"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::prototype.addListener 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "http"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::createServer 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Server 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::request 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::get 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "https"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::createServer 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Server 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::request 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::get 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "http2"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::createSecureServer 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Http2ServerRequest.prototype.setTimeout 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Http2ServerResponse.prototype.end 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Http2ServerResponse.prototype.setTimeout 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Http2ServerResponse.prototype.createPushResponse 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "net"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Server.prototype.getConnections 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Server.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.setTimeout 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.write 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.connect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::createConnection 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Server.prototype.listen 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "fs"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::access 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::ftruncate 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::mkdir 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::mkdtemp 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::readdir 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::readFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::readlink 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::realpath 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::truncate 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::appendFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::symlink 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::copyFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::open 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::writeFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::chmod 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::fchmod 
+[27/4/2026 17:5:7] [INFO] lchmod is undefined in module::fs 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::link 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::rename 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::chown 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::fchown 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::lchown 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::futimes 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::utimes 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::exists 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::fdatasync 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::fstat 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::fsync 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::lstat 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::stat 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::rmdir 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::unlink 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::read 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::write 
+[27/4/2026 17:5:7] [INFO] realpath.native is undefined in module::fs 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "dns"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::lookupService 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::lookup 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolve 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolve4 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolve6 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveCname 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveMx 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveNaptr 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveNs 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolvePtr 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveSoa 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveSrv 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveTxt 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::resolveAny 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::reverse 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "crypto"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::pbkdf2 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::randomBytes 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::randomFill 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::generateKeyPair 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::scrypt 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "domain"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Domain.prototype.bind 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Domain.prototype.intercept 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "zlib"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Deflate.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Inflate.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Gzip.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Gunzip.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::DeflateRaw.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::InflateRaw.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Unzip.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Deflate.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Inflate.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Gzip.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Gunzip.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::DeflateRaw.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::InflateRaw.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Unzip.prototype.flush 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Deflate.prototype.params 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::deflate 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::deflateRaw 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::gunzip 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::gzip 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::inflate 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::inflateRaw 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::unzip 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "child_process"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::exec 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::execFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "cluster"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::disconnect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Worker.prototype.send 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "process"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::send 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::nextTick 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "dgram"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.bind 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.close 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Socket.prototype.send 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::createSocket 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "tls"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::connect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::TLSSocket.prototype.renegotiate 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "stream"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Writable.prototype.write 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Writable.prototype.end 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::finished 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::pipeline 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "global"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::setImmediate 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::setTimeout 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "inspector"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Session.prototype.post 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "worker_threads"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Worker.prototype.terminate 
+[27/4/2026 17:5:7] [INFO] Instrumenting module:: "readline"
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Interface.prototype.question 
+[27/4/2026 17:5:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:5:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:5:7] [INFO] Instrumenting module::express 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.render 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.json 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.jsonp 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.redirect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.render 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.send 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::response.sendFile 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.checkout 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.copy 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.delete 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.get 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.head 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.lock 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.merge 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.mkactivity 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.mkcol 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.move 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.m-search 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.notify 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.options 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.patch 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.post 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.purge 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.put 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.report 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.search 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.subscribe 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.trace 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.unlock 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.unsubscribe 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.use 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.all 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::application.param 
+[27/4/2026 17:5:7] [INFO] Router.checkout is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.copy is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.delete is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.get is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.head is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.lock is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.merge is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.mkactivity is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.mkcol is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.move is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.m-search is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.notify is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.options is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.patch is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.post is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.purge is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.put is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.report is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.search is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.subscribe is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.trace is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.unlock is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.unsubscribe is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.use is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.all is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Router.param is undefined in module::express 
+[27/4/2026 17:5:7] [INFO] Instrumenting module::pg 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Client.prototype.connect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Client.prototype.query 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Pool.prototype.connect 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Pool.prototype.query 
+[27/4/2026 17:5:7] [INFO] Instrumenting function ::Pool.prototype.end 
+[27/4/2026 17:5:7] [INFO] connect is undefined in module::pg 
+[27/4/2026 17:5:8] [INFO] Application port number is auto-detected as :: 8000 
+[27/4/2026 17:5:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:5:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:7] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:6:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:6:7] [INFO] data processing starts 
+[27/4/2026 17:6:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:6:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:6:7] [INFO] data processing ends 
+[27/4/2026 17:6:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:6:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:6:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:6:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:7] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:7:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:7:7] [INFO] data processing starts 
+[27/4/2026 17:7:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:7:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:7:7] [INFO] data processing ends 
+[27/4/2026 17:7:8] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:7:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:7:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:43] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:43] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:7:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:7] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:8:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:8:7] [INFO] data processing starts 
+[27/4/2026 17:8:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:8:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:8:7] [INFO] data processing ends 
+[27/4/2026 17:8:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:8:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:8:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:8:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:9:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:9:7] [INFO] data processing starts 
+[27/4/2026 17:9:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:9:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:9:7] [INFO] data processing ends 
+[27/4/2026 17:9:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:9:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:9:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:43] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:43] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:9:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:7] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:7] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:10:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:10:7] [INFO] data processing starts 
+[27/4/2026 17:10:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:10:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:10:7] [INFO] data processing ends 
+[27/4/2026 17:10:9] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:10:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:10:15] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:17] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:23] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:38] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:39] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:40] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:41] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:42] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:43] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:44] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:45] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:46] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:47] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:48] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:49] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:50] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:51] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:52] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:53] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:54] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:55] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:56] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:57] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:58] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:10:59] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:0] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:1] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:2] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:3] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:4] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:5] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:6] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:7] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 17:11:7] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 17:11:7] [INFO] data processing starts 
+[27/4/2026 17:11:7] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 17:11:7] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 17:11:7] [INFO] data processing ends 
+[27/4/2026 17:11:10] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:11] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:12] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:13] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:14] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:15] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 17:11:15] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+[27/4/2026 17:11:16] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:18] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:19] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:20] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:21] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:22] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:24] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:25] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:26] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:27] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:28] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:29] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:30] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:31] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:32] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:33] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:34] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:35] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:36] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:37] [CRITICAL] txn dropped due to sampling factor 
+[27/4/2026 17:11:37] [CRITICAL] txn dropped due to sampling factor 

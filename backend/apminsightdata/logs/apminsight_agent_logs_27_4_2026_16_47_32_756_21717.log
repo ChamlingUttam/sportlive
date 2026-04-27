@@ -1,0 +1,230 @@
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "events"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::prototype.addListener 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "http"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::createServer 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Server 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::request 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::get 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "https"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::createServer 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Server 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::request 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::get 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "http2"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::createSecureServer 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Http2ServerRequest.prototype.setTimeout 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Http2ServerResponse.prototype.end 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Http2ServerResponse.prototype.setTimeout 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Http2ServerResponse.prototype.createPushResponse 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "net"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Server.prototype.getConnections 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Server.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.setTimeout 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.write 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.connect 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::createConnection 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Server.prototype.listen 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "fs"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::access 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::ftruncate 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::mkdir 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::mkdtemp 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::readdir 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::readFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::readlink 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::realpath 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::truncate 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::appendFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::symlink 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::copyFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::open 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::writeFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::chmod 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::fchmod 
+[27/4/2026 16:47:32] [INFO] lchmod is undefined in module::fs 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::link 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::rename 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::chown 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::fchown 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::lchown 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::futimes 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::utimes 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::exists 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::fdatasync 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::fstat 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::fsync 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::lstat 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::stat 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::rmdir 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::unlink 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::read 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::write 
+[27/4/2026 16:47:32] [INFO] realpath.native is undefined in module::fs 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "dns"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::lookupService 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::lookup 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolve 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolve4 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolve6 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveCname 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveMx 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveNaptr 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveNs 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolvePtr 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveSoa 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveSrv 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveTxt 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::resolveAny 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::reverse 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "crypto"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::pbkdf2 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::randomBytes 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::randomFill 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::generateKeyPair 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::scrypt 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "domain"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Domain.prototype.bind 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Domain.prototype.intercept 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "zlib"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Deflate.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Inflate.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Gzip.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Gunzip.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::DeflateRaw.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::InflateRaw.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Unzip.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Deflate.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Inflate.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Gzip.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Gunzip.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::DeflateRaw.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::InflateRaw.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Unzip.prototype.flush 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Deflate.prototype.params 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::deflate 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::deflateRaw 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::gunzip 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::gzip 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::inflate 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::inflateRaw 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::unzip 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "child_process"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::exec 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::execFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "cluster"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::disconnect 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Worker.prototype.send 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "process"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::send 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::nextTick 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "dgram"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.bind 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.close 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Socket.prototype.send 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::createSocket 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "tls"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::connect 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::TLSSocket.prototype.renegotiate 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "stream"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Writable.prototype.write 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Writable.prototype.end 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::finished 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::pipeline 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "global"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::setImmediate 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::setTimeout 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "inspector"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Session.prototype.post 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "worker_threads"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Worker.prototype.terminate 
+[27/4/2026 16:47:32] [INFO] Instrumenting module:: "readline"
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::Interface.prototype.question 
+[27/4/2026 16:47:32] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 16:47:32] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 16:47:32] [INFO] Instrumenting module::express 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.render 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.json 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.jsonp 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.redirect 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.render 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.send 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::response.sendFile 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.checkout 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.copy 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.delete 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.get 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.head 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.lock 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.merge 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.mkactivity 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.mkcol 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.move 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.m-search 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.notify 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.options 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.patch 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.post 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.purge 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.put 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.report 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.search 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.subscribe 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.trace 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.unlock 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.unsubscribe 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.use 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.all 
+[27/4/2026 16:47:32] [INFO] Instrumenting function ::application.param 
+[27/4/2026 16:47:32] [INFO] Router.checkout is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.copy is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.delete is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.get is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.head is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.lock is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.merge is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.mkactivity is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.mkcol is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.move is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.m-search is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.notify is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.options is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.patch is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.post is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.purge is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.put is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.report is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.search is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.subscribe is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.trace is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.unlock is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.unsubscribe is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.use is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.all is undefined in module::express 
+[27/4/2026 16:47:32] [INFO] Router.param is undefined in module::express 
+[27/4/2026 16:47:33] [INFO] Instrumenting module::pg 
+[27/4/2026 16:47:33] [INFO] Instrumenting function ::Client.prototype.connect 
+[27/4/2026 16:47:33] [INFO] Instrumenting function ::Client.prototype.query 
+[27/4/2026 16:47:33] [INFO] Instrumenting function ::Pool.prototype.connect 
+[27/4/2026 16:47:33] [INFO] Instrumenting function ::Pool.prototype.query 
+[27/4/2026 16:47:33] [INFO] Instrumenting function ::Pool.prototype.end 
+[27/4/2026 16:47:33] [INFO] connect is undefined in module::pg 
+[27/4/2026 16:47:33] [INFO] Application port number is auto-detected as :: 8000 
+[27/4/2026 16:48:32] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","apminsight":"^5.4.0","dotenv":"^17.4.2","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[27/4/2026 16:48:32] [CRITICAL] Agent not configured properly. Please check the apminsightnode.json file for the configured licenseKey. Note: Copy-paste the entire alphanumeric device key as the license key. 
+[27/4/2026 16:48:32] [INFO] data processing starts 
+[27/4/2026 16:48:32] [CRITICAL]  Unknown response code ::undefined 
+[27/4/2026 16:48:32] [INFO] intiating /arh/data request to undefined:443 
+[27/4/2026 16:48:32] [INFO] data processing ends 
+[27/4/2026 16:48:40] [INFO] while initiating req to /arh/data, endpoint https://undefined:443/, failed: getaddrinfo ENOTFOUND undefined moving onto next endpoint 
+[27/4/2026 16:48:40] [ERROR] Error occured for in /arh/data request Error: All endpoints failed
+    at tryEndpoint (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:13:16)
+    at /home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:42:17
+    at ClientRequest.<anonymous> (/home/chamling/Desktop/sportlive/backend/node_modules/apminsight/lib/communication/reqhandler.js:90:9)
+    at ClientRequest.emit (node:events:509:20)
+    at ClientRequest.emit (node:domain:473:12)
+    at emitErrorEvent (node:_http_client:109:11)
+    at TLSSocket.socketErrorListener (node:_http_client:593:5)
+    at TLSSocket.emit (node:events:509:20)
+    at TLSSocket.emit (node:domain:473:12)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
